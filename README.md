@@ -1,16 +1,84 @@
-## Hi there 👋
+<h1 align="center">hey there 👋</h1>
 
-<!--
-**Saadp001/Saadp001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🙋‍♂️ About Me  
+I'm **Saad Patel**, an aspiring **Backend & DevOps Engineer** who loves building real-world systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔧 Working on Backend Development (Python, FastAPI, Flask)  
+- ☁️ Learning & implementing DevOps concepts (AWS, Docker, CI/CD, Kubernetes)  
+- 🏗 Built an **End-to-End DevOps E-Commerce Project**  
+- 🌦 Created a **real-time weather web app** using Flask + Gemini API  
+- ⚡ In my free time, I learn new technologies and work on personal projects  
+
+---
+
+## 🌐 Connect With Me  
+<p align="left">
+  <a href="https://www.linkedin.com/in/saad-patel-469016314//">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge" />
+  </a>
+  <a href="https://github.com/Saadp001">
+    <img src="https://img.shields.io/badge/GitHub-000?logo=github&style=for-the-badge" />
+  </a>
+  <a href="mailto:psaad2988@gmail.com">
+    <img src="https://img.shields.io/badge/Email-red?logo=gmail&style=for-the-badge" />
+  </a>
+  <!-- <a href="https://your-portfolio-link.com">
+    <img src="https://img.shields.io/badge/Portfolio-121212?style=for-the-badge&logo=vercel" />
+  </a> -->
+</p>
+
+---
+
+## 🛠️ Languages & Tools  
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" height="45" />
+</p>
+
+---
+
+## 🚀 Projects  
+
+### 🔥 **End-to-End DevOps E-Commerce Project**
+- Built a complete CI/CD pipeline with GitHub Actions  
+- Dockerized microservices and managed deployments with Argo CD  
+- Provisioned AWS infrastructure using Terraform (EKS, VPC, ALB)
+- Deployed the application on Kubernetes with scalable cloud architecture 
+- ➡️ *Repo:* [https://github.com/Saadp001/ultimate-devops-project-demo]
+
+---
+
+### ⚡ **FastAPI Task Manager (Async + JWT Auth**
+- Async endpoints, Postgres, JWT  
+- Docker Compose + GitHub Actions  
+➡️ *Repo:* [Add link]
+
+---
+
+### 🌦 **Real-Time Weather App (Flask + Gemini API)**
+- Live weather data fetching  
+- Clean UI + backend integration  
+➡️ *Repo:* [Add link]
+
+---
+
+<!-- <p GitHub Stats /p>  -->
+<!-- <p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Saadp001&show_icons=true&theme=tokyonight" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saadp001&layout=compact&theme=tokyonight" height="160" />
+</p> -->
+
+---
+
+⭐ *Thanks for visiting! Reach out if you want to collaborate 🚀*
+
