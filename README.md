@@ -15,7 +15,7 @@ I'm **Saad Patel**, an aspiring **Backend & DevOps Engineer** who loves building
 
 ## 🌐 Connect With Me  
 <p align="left">
-  <a href="https://www.linkedin.com/in/https://www.linkedin.com/in/saad-patel-469016314/">
+  <a href="https://www.linkedin.com/in/saad-patel-469016314/">
     <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge" />
   </a>
   <a href="https://github.com/Saadp001">
