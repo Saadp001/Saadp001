@@ -58,17 +58,20 @@ I'm **Saad Patel**, an aspiring **Backend & DevOps Engineer** who loves building
 
 ---
 
-### ⚡ **FastAPI Task Manager (Async + JWT Auth**
-- Async endpoints, Postgres, JWT  
-- Docker Compose + GitHub Actions  
-➡️ *Repo:* [Add link]
+### ⚡ **URL Shortener + QR Generator — FastAPI**
+- Built a production-ready URL shortener with deterministic short codes and QR generation.
+- Integrated Neon PostgreSQL with SQLAlchemy and deployed backend on Render.
+- Designed a modern responsive frontend using HTML/CSS/JS and hosted on Vercel.
+- Implemented QR downloads, redirect logic, CORS fixes, and clean modular architecture.  
+➡️ *Repo:* [https://github.com/Saadp001/FastAPI_Shortner_qr]
 
 ---
 
 ### 🌦 **Real-Time Weather App (Flask + Gemini API)**
-- Live weather data fetching  
-- Clean UI + backend integration  
-➡️ *Repo:* [Add link]
+- Built a real-time weather app with OpenWeather API and AI-powered insights using Gemini.
+- Designed a clean UI with dynamic cards and integrated PostgreSQL caching for efficient API usage.
+- Containerized and deployed on Railway using Docker + Gunicorn with environment-based configuration.
+➡️ *Repo:* [https://github.com/Saadp001/weather-ai-app]
 
 ---
 
