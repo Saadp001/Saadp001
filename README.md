@@ -8,7 +8,7 @@ I'm **Saad Patel**, an aspiring **Backend & DevOps Engineer** who loves building
 - 🔧 Working on Backend Development (Python, FastAPI, Flask)  
 - ☁️ Learning & implementing DevOps concepts (AWS, Docker, CI/CD, Kubernetes)  
 - 🏗 Built an **End-to-End DevOps E-Commerce Project**  
-- 🌦 Created a **real-time weather web app** using Flask + Gemini API  
+
 - ⚡ In my free time, I learn new technologies and work on personal projects  
 
 ---
